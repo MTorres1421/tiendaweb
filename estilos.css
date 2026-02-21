@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+
+.producto {
+    background: white;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 15px;
+    width: 200px;
+    box-shadow: 0px 0px 5px rgba(0,0,0,0.2);
+}
+
+.tachado {
+    text-decoration: line-through;
+    color: red;
+}
+
+.oferta {
+    color: green;
+    font-weight: bold;
+}
+.producto img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 100px;
+}
